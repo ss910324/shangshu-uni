@@ -1,0 +1,14 @@
+diff --git a/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js b/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js
+index ada42e9..b983ccc 100644
+--- a/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js
++++ b/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js
+@@ -1,6 +1,8 @@
+ const qs = require('querystring')
+ const loaderUtils = require('loader-utils')
+-const { compileTemplate } = require('@vue/component-compiler-utils')
++// Use DCloud-patched component-compiler-utils so mp template exports
++// (recyclableRender/components) are declared consistently.
++const { compileTemplate } = require('../../../@vue/component-compiler-utils')
+ 
+ // Loader that compiles raw template into JavaScript functions.
+ // This is injected by the global pitcher (../pitch) for template

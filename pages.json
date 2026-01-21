@@ -1,0 +1,1920 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/index/index2",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/life/life",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/games/gameIndex",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": false,
+				"navigationBarTitleText": "玩游戏"
+			}
+		},
+		{
+			"path": "pages/mine/mine2",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationBarTitleText": "会员中心",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationBarTitleText": "会员中心",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/index/login",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/index/bindPhone",
+			"style": {
+				"enablePullDownRefresh": false,
+				"navigationBarTitleText": "绑定手机号"
+			}
+		}
+	],
+	"subPackages": [
+		// 游戏
+		{
+			"root": "game",
+			"pages": [
+				{
+					"path": "task",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "游戏共富"
+					}
+				},
+				{
+					"path": "allGames",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "全部游戏"
+					}
+				},
+				{
+					"path": "pointsCenter",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "积分中心"
+					}
+				},
+				{
+					"path": "mylotteryTicket",
+					"style": {
+						"navigationBarTitleText": "我的彩票"
+					}
+				},
+				{
+					"path": "pointsRedemp",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "积分兑换"
+					}
+				},
+				{
+					"path": "invitedPage",
+					"style": {
+						"navigationBarTitleText": "邀请好友"
+					}
+				}
+			]
+		},
+		{
+			"root": "recharge", //此包不可新增文件
+			"pages": [
+				{
+					"path": "index/index",
+					"style": {
+						"navigationBarTitleText": "手机充值",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "detail/detail",
+					"style": {
+						"navigationBarTitleText": "手机充值",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "list/index",
+					"style": {
+						"navigationBarTitleText": "充值历史",
+						"enablePullDownRefresh": true
+					}
+				}
+			]
+		},
+		{
+			"root": "marketing",
+			"pages": [
+				{
+					"path": "bargain/index",
+					"style": {
+						"navigationBarTitleText": "砍价",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "bargain/bargainProgress",
+					"style": {
+						"navigationBarTitleText": "我的砍价",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enableShareAppMessage": true
+					}
+				},
+				{
+					"path": "bargain/helpBargain",
+					"style": {
+						"navigationBarTitleText": "我的砍价",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				}
+			]
+		},
+		{
+			"root": "pagesExt",
+			"pages": [
+				{
+					"path": "myOrder/index", //我的订单
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "我的订单",
+						"navigationBarBackgroundColor": "#FFFFFF"
+						// 	"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "coupon/index",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "我的优惠券"
+						// 	"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "coupon/chooseCoupon",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "选择优惠券"
+						// 	"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "pagesB",
+			"pages": [
+				{
+					"path": "address/address",
+					"style": {
+						"navigationBarTitleText": "收货地址",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "address/addressadd",
+					"style": {
+						"navigationBarTitleText": "编辑收货地址",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "maidan/maidanlog",
+					"style": {
+						"navigationBarTitleText": "买单付款记录",
+						"enablePullDownRefresh": false
+					}
+				}
+			]
+		},
+		{
+			"root": "pagesD",
+			"pages": [
+				{
+					"path": "newscore/ogLog",
+					"custom_file": "yx_new_score",
+					"style": {
+						"navigationBarTitleText": "AI消费记录"
+					}
+				},
+				{
+					"path": "newscore/releaseLog",
+					"custom_file": "yx_new_score",
+					"style": {
+						"navigationBarTitleText": "补贴释放明细"
+					}
+				}
+			]
+		},
+		{
+			"root": "pagesC",
+			"pages": [
+				{
+					"path": "releasePoints/cashbacklog",
+					"custom_file": "yx_cashback_multiply",
+					"style": {
+						"navigationBarTitleText": "返现记录"
+					}
+				}
+			]
+		},
+		{
+			"root": "my",
+			"pages": [
+				{
+					"path": "money/getMoney",
+					"custom_file": "my",
+					"style": {
+						"navigationBarTitleText": "健康金领取",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "money/jzMoney",
+					"custom_file": "my",
+					"style": {
+						"navigationBarTitleText": "我的捐赠",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "money/prizePool",
+					"custom_file": "my",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "公益奖池"
+					}
+				},
+				{
+					"path": "money/inviteRules",
+					"custom_file": "my",
+					"style": {
+						"navigationBarTitleText": "签到规则"
+					}
+				},
+				{
+					"path": "money/signIn",
+					"custom_file": "my",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "签到",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/downshoporder",
+					"custom_file": "member_level_downorder_collect",
+					"style": {
+						"navigationBarTitleText": "下级商城订单",
+						"enablePullDownRefresh": true,
+						"titleNView": {
+							"searchInput": {
+								"placeholder": "输入关键字搜索",
+								"borderRadius": "15px"
+							}
+						}
+					}
+				},
+				{
+					"path": "my/downshoporderdetail",
+					"custom_file": "member_level_downorder_collect",
+					"style": {
+						"navigationBarTitleText": "下级商城订单详情",
+						"enablePullDownRefresh": true,
+						"titleNView": {
+							"searchInput": {
+								"placeholder": "输入关键字搜索",
+								"borderRadius": "15px"
+							}
+						}
+					}
+				},
+				{
+					"path": "my/team",
+					"custom_file": "team_data",
+					"style": {
+						"navigationBarTitleText": "团队统计"
+					}
+				},
+				{
+					"path": "my/freezemoneylog",
+					"custom_file": "freeze_money",
+					"style": {
+						"navigationBarTitleText": "冻结资金"
+					}
+				},
+				{
+					"path": "my/editParent",
+					"custom_file": "member_edit_parent",
+					"style": {
+						"navigationBarTitleText": "修改上级"
+					}
+				},
+				{
+					"path": "my/jichamoneylog",
+					"custom_file": "teamfenhong_jichamoney",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/fenhongmaxToScore",
+					"custom_file": "fenhong_max_add",
+					"style": {
+						"navigationBarTitleText": "分红额度转积分"
+					}
+				},
+				{
+					"path": "my/liandong",
+					"custom_file": "up_giveparent",
+					"style": {
+						"navigationBarTitleText": "数据统计"
+					}
+				},
+				{
+					"path": "my/jichamoneywithdraw",
+					"custom_file": "teamfenhong_jichamoney",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/tagageapply",
+					"custom_file": "member_tag_age"
+				},
+				{
+					"path": "my/forzengxcommissionlog",
+					"custom_file": "member_forzengxcommission",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				},
+				{
+					"path": "my/combinemoney",
+					"custom_file": "system_combinemoney",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/combinemoneylog",
+					"custom_file": "system_combinemoney",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				},
+				{
+					"path": "my/jqfenhonggxz",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/productlvxinreplace",
+					"custom_file": "product_lvxin_replace_remind",
+					"style": {
+						"navigationBarTitleText": "我的滤芯"
+					}
+				},
+				{
+					"path": "my/productdeposit",
+					"custom_file": "product_deposit_mode",
+					"style": {
+						"navigationBarTitleText": "我的押金"
+					}
+				},
+				{
+					"path": "my/shopscorelog",
+					"custom_file": "member_shopscore",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/upgradescorelog",
+					"custom_file": "member_upgradescore",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/dedamountlog",
+					"custom_file": "member_dedamount",
+					"style": {
+						"navigationBarTitleText": "我的抵扣金",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/saveinfo",
+					"custom_file": "team_update_member_info",
+					"style": {
+						"navigationBarTitleText": "修改资料"
+					}
+				},
+				{
+					"path": "my/cashbackLockLog",
+					"custom_file": "yx_cashback_decmoney_lock",
+					"style": {
+						"navigationBarTitleText": "冻结余额明细"
+					}
+				},
+				{
+					"path": "my/xianjinrecharge",
+					"custom_file": "commission_xianjin_percent",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/xianjinwithdraw",
+					"custom_file": "commission_xianjin_percent",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/xianjinlog",
+					"custom_file": "commission_xianjin_percent",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				},
+				{
+					"path": "my/withdrawXiaoetong",
+					"custom_file": "transfer_farsion",
+					"style": {
+						"navigationBarTitleText": "快商小额通签约",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/memberCode",
+					"custom_file": "member_code",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/tongzhenglog",
+					"custom_file": "product_givetongzheng",
+					"style": {
+						"navigationBarTitleText": "通证记录",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/tongzhengreleaselog",
+					"custom_file": "product_givetongzheng",
+					"style": {
+						"navigationBarTitleText": "通证释放记录",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/tongzhengtransfer",
+					"custom_file": "product_givetongzheng",
+					"style": {
+						"navigationBarTitleText": "通证转账",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/tongzhengorderlog",
+					"custom_file": "product_givetongzheng",
+					"style": {
+						"navigationBarTitleText": "通证订单记录",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/xiaofeimoneylog",
+					"custom_file": "commission_xiaofei",
+					"style": {
+						"navigationBarTitleText": "冻结佣金明细",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/invitecashbacklog",
+					"custom_file": "yx_invite_cashback",
+					"style": {
+						"navigationBarTitleText": "邀请返现明细",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/fhcopieslog",
+					"custom_file": "fenhong_jiaquan_bylevel",
+					"style": {
+						"navigationBarTitleText": "分红份数",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "sign/index",
+					"style": {
+						"navigationBarTitleText": "签到",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "sign/signRank",
+					"style": {
+						"navigationBarTitleText": "签到排名",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "sign/signrecord",
+					"style": {
+						"navigationBarTitleText": "签到记录",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "my/fuchi",
+					"custom_file": "commission_frozen",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/levelinfo",
+					"style": {
+						"navigationBarTitleText": "等级说明",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/levelup",
+					"style": {
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/scorelog",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/scoreTransfer",
+					"custom_file": "score_transfer",
+					"style": {
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/scoreWithdraw",
+					"custom_file": "score_withdraw",
+					"style": {
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/gongxianLog",
+					"custom_file": "member_gongxian",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/favorite",
+					"style": {
+						"navigationBarTitleText": "我的收藏",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/history",
+					"style": {
+						"navigationBarTitleText": "我的足迹",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/paypwd",
+					"style": {
+						"navigationBarTitleText": "设置支付密码",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/set",
+					"style": {
+						"navigationBarTitleText": "个人设置",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/setpwd",
+					"style": {
+						"navigationBarTitleText": "修改密码",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/setnickname",
+					"style": {
+						"navigationBarTitleText": "设置昵称",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setrealname",
+					"style": {
+						"navigationBarTitleText": "设置姓名",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/settel",
+					"style": {
+						"navigationBarTitleText": "设置手机号",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setsex",
+					"style": {
+						"navigationBarTitleText": "设置性别",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setbirthday",
+					"style": {
+						"navigationBarTitleText": "设置生日",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setaliaccount",
+					"style": {
+						"navigationBarTitleText": "设置支付宝账号",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setbankinfo",
+					"style": {
+						"navigationBarTitleText": "设置银行卡账号",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/sethuifuinfo",
+					"custom_file": "pay_huifu",
+					"style": {
+						"navigationBarTitleText": "设置资料",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/bscore",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/bscorelog",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "my/setother",
+					"style": {
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my/setadapayinfo",
+					"custom_file": "pay_adapay",
+					"style": {
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "money/moneylog",
+					"style": {
+						"navigationBarTitleText": "健康金明细",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "money/withdraw",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "money/recharge",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "money/rechargeToMember",
+					"custom_file": "money_transfer",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "business/businessApply",
+					"custom_file": "business",
+					"style": {
+						"navigationBarTitleText": "商户入驻",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#212121"
+					}
+				},
+				{
+					"path": "address/address",
+					"custom_file": "address",
+					"style": {
+						"navigationBarTitleText": "收货地址"
+					}
+				},
+				{
+					"path": "address/addressList",
+					"custom_file": "address",
+					"style": {
+						"navigationBarTitleText": "收货地址"
+					}
+				},
+				// 补贴
+				{
+					"path": "subsidy/subsidycenter",
+					"style": {
+						"navigationBarTitleText": "补贴中心"
+					}
+				}
+			]
+		},
+		{
+			"root": "activity", //此包不可新增文件
+			"pages": [
+				{
+					"path": "commission/index",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "commission/myteam",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "我的圈子"
+					}
+				},
+				{
+					"path": "commission/poster",
+					"style": {
+						"navigationBarTitleText": "分享海报",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "commission/fhlog",
+					"style": {
+						"navigationBarTitleText": "分红记录",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "commission/withdraw",
+					"style": {
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "commission/commissionlog",
+					"style": {
+						"navigationBarTitleText": "提现记录",
+						"enablePullDownRefresh": true
+					}
+				}
+				//此包不可新增文件
+			]
+		},
+		{
+			"root": "shopEx",
+			"pages": [
+				{
+					"path": "instructions/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "福利宝说明",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "机票",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/city",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "选择城市",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/flight-list/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "机票",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "internationalairticket/addpassengers/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "新增乘客",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/addpassengers/list",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "选择乘机人",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/flight-detail/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "选择仓位",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/flight-notarize/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单确认",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/flight-order/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的订单",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "internationalairticket/order-detail/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的订单",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cityList/cityList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "城市列表",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "特惠电影",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/list/list",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "当前影片排期",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/movies/movies",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "影院列表",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/details/details",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "影片详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/seat/seat",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "选择座位",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/exchangeSuccessful/exchangeSuccessful",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "兑换成功",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/myOrder/myOrder",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的订单",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "cinema/orderDetails/orderDetails",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "大牌点餐",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/shopMain/shopMain",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "大牌点餐",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "ordering/storeList/storeList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "门店列表",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "ordering/types/types",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "门店列表",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/details/details",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "商品详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/pay/pay",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "立即购买",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/myOrder/myOrder",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的订单",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "ordering/orderDetails/orderDetails",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "平台自营",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "jdShop/details/details",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "商品详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"navigationStyle": "custom",
+						"enableShareAppMessage": true,
+						"enableShareTimeline": true
+					}
+				},
+				{
+					"path": "jdShop/goodsList/goodsList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "jdShop/shop/buy",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单信息",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/order/order",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单中心",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/order/orderDetail",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/order/logistic",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "物流详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/address/address",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的地址",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "jdShop/commonWeb",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "商品评价",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "gasStation/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "加油站",
+						"enablePullDownRefresh": true,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "gasStation/order/order",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "加油",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "gasStation/order/orderCenter",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的订单",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "gasStation/order/orderDetail",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "components/cashier/cashier",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "收银台",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "hotel/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "酒店",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "hotel/hotelDetail/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "设施详情",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "hotel/hotel/moreHotel",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "酒店",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "hotel/detail/detail",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "酒店详情",
+						"enablePullDownRefresh": false,
+						// "navigationBarBackgroundColor": "#FFFFFF",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "hotel/order/order",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "生成订单",
+						"enablePullDownRefresh": false,
+						// "navigationBarBackgroundColor": "#FFFFFF"
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "hotel/order/orderList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "酒店订单",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "hotel/order/orderDetail",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/index",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "火车票",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/index/searchtrainTickets",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "查询车票",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/trainumdetails",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "车次详情",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/stopstation",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "经停站",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/toLogin",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "登录12306",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/retpassword",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "找回密码",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/gotoregister",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "12306账号注册",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/fillintheorder",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "填写订单",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/passengerList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "乘客列表",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/index/addpassengers",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "新增乘客",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/order/orderDetails",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单详情",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true // 开启下拉刷新
+					}
+				},
+				{
+					"path": "trainTicket/order/changeOrderdetail",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "改签-订单详情",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/order/orderList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "订单",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"onReachBottomDistance": 100
+					}
+				},
+				{
+					"path": "trainTicket/order/Changeselectrain",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "改签-选择车次",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/order/canTrainumber",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "可改签车次",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/order/chooseSeat",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "改签-选择坐席",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/order/changeFillorder",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "改签-填写订单",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/mine/mine",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "我的",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/mine/resetPassword",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "重置密码",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/mine/passengerList",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "乘客列表",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "trainTicket/mine/compSugge",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "投诉与建议",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/city",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "选择城市",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/country",
+					"style": {
+						"navigationBarTitleText": "选择国家/地区",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/index/inforVerification",
+					"style": {
+						"navigationBarTitleText": "信息检验",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/ProtocolAuthorization",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "火车票12306会员授权",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "trainTicket/index/Insurance",
+					"custom_file": "shopEx",
+					"style": {
+						"navigationBarTitleText": "投保说明",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				}
+			]
+		},
+		// 美团
+		{
+			"root": "Meituan",
+			"pages": [
+				{
+					"path": "index/index",
+					"custom_file": "Meituan",
+					"style": {
+						"navigationBarTitleText": "美团外卖/团购",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "index/webView",
+					"custom_file": "Meituan",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				},
+				{
+					"path": "index/cashier",
+					"custom_file": "Meituan",
+					"style": {
+						"navigationBarTitleText": "收银台"
+					}
+				},
+				{
+					"path": "index/webViewother",
+					"custom_file": "Meituan",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				}
+			]
+		},
+		// 商务端
+		{
+			"root": "pagesBusiness",
+			"pages": [
+				{
+					"path": "business/index/index",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "商务中心",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "business/index/applyBusiness",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "成为商务",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/index/completeProfile",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "完善信息"
+					}
+				},
+				{
+					"path": "business/index/applyProxy",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "成为代理",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/index/applyResult",
+					"custom_file": "Business",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/index/teamPerformance",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "团队业绩排行榜",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "business/index/personalPerformance",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "个人业绩排行榜",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "business/index/performanceDetail",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "业绩明细",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "business/businessSchool/index",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "商学院",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/shop/index",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "店铺",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},{
+					"path": "business/shop/shopDetail",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "店铺详情",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/mine/index",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "我的",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/mine/commission",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "佣金",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business/mine/recommendBusiness",
+					"style": {
+						"navigationBarTitleText": "推荐商务",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/mine/info",
+					"style": {
+						"navigationBarTitleText": "个人信息",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/businessSchool/firstGold",
+					"style": {
+						"navigationBarTitleText": "新手第一桶金",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/businessSchool/firstGoldDetail",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/index/announcement",
+					"style": {
+						"navigationBarTitleText": "公告",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "business/index/announcementDetail",
+					"custom_file": "Business",
+					"style": {
+						"navigationBarTitleText": "公告详情",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "regionalAgent/index/index",
+					"style": {
+						"navigationBarTitleText": "区域中心",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "regionalAgent/index/proxyGuidance",
+					"style": {
+						"navigationBarTitleText": "区域代理",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "regionalAgent/partner/index",
+					"style": {
+						"navigationBarTitleText": "合伙人",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "regionalAgent/partner/addPartner",
+					"style": {
+						"navigationBarTitleText": "添加合伙人",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "regionalAgent/myRegional/index",
+					"style": {
+						"navigationBarTitleText": "我的区域",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "regionalAgent/myRegional/addBusiness",
+					"style": {
+						"navigationBarTitleText": "添加商务",
+						"navigationBarBackgroundColor": "#FFFFFF"
+					}
+				},
+				{
+					"path": "regionalAgent/myRegional/receiveApplication",
+					"style": {
+						"navigationBarTitleText": "收到的申请",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "regionalAgent/mine/index",
+					"style": {
+						"navigationBarTitleText": "我的公司",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "regionalAgent/mine/proxyQuery",
+					"style": {
+						"navigationBarTitleText": "区域代理查询",
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "regionalAgent/mine/commission",
+					"style": {
+						"navigationBarTitleText": "我的佣金",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "brandInnovation/index",
+					"style": {
+						"navigationBarTitleText": "品创中心"
+					}
+				},
+				{
+					"path": "brandInnovation/specialZone",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "品创专区"
+					}
+				}
+			]
+		},
+		//收银台
+		{
+			"root": "maidan",
+			"pages": [
+				{
+					"path": "pay",
+					"style": {
+						"navigationBarTitleText": "买单付款"
+					}
+				},
+				{
+					"path": "maidanlog",
+					"style": {
+						"navigationBarTitleText": "买单付款记录",
+						"enablePullDownRefresh": true,
+						"titleNView": {
+							"searchInput": {
+								"placeholder": "输入订单号搜索",
+								"borderRadius": "15px"
+							},
+							"buttons": [
+								{
+									"type": "home"
+								}
+							]
+						}
+					}
+				},
+				{
+					"path": "maidandetail",
+					"style": {
+						"navigationBarTitleText": "买单付款详情",
+						"enablePullDownRefresh": true
+					}
+				}
+			]
+		},
+		{
+			"root": "admin",
+			"pages": [
+				{
+					"path": "index",
+					"style": {
+						"navigationBarTitleText": "商家中心",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#212121"
+					}
+				},
+				{
+					"path": "setting",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "配置"
+					}
+				},
+				{
+					"path": "storeSet",
+					"style": {
+						"navigationBarTitleText": "店铺信息",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#212121"
+					}
+				},
+				{
+					"path": "account",
+					"style": {
+						"navigationBarTitleText": "账户",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false,
+						"navigationBarBackgroundColor": "#212121"
+					}
+				},
+				{
+					"path": "BalanceList",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "余额明细"
+					}
+				},
+				{
+					"path": "detail",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "提现明细"
+					}
+				},
+				{
+					"path": "Withdrawal",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "余额提现"
+					}
+				}
+			]
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#F5F5F5"
+		// "navigationStyle": "custom"
+	},
+	"tabBar": {
+		"custom": true,
+		"color": "#7A7E83",
+		"selectedColor": "#ff4d4f",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home1.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/games/gameIndex",
+				"text": "玩游戏"
+			},
+			{
+				"pagePath": "pages/life/life",
+				"iconPath": "static/shopping-bag.png",
+				"selectedIconPath": "static/shopping-bag1.png",
+				"text": "本地生活"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"iconPath": "static/user-male-circle.png",
+				"selectedIconPath": "static/user-male-circle1.png",
+				"text": "我的"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

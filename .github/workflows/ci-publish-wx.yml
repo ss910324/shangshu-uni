@@ -1,0 +1,34 @@
+name: CI Build and Publish WeChat Mini Program
+
+on:
+  push:
+    branches: [ main ]
+    tags:
+      - 'v*.*.*'
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build mp-weixin
+        run: npm run ci:build:mp-weixin
+
+      - name: Upload to WeChat (miniprogram-ci)
+        env:
+          WX_APPID: ${{ secrets.WX_APPID }}
+          WX_PRIVATE_KEY: ${{ secrets.WX_PRIVATE_KEY }}
+          WX_VERSION: ${{ github.ref_name }}
+          WX_PROJECT_PATH: dist/build/mp-weixin
+          GITHUB_SHA: ${{ github.sha }}
+        run: node scripts/ci/upload-wx.js

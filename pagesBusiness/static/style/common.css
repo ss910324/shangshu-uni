@@ -1,0 +1,97 @@
+@page {
+    background-color: #f7f7f7;
+}
+.fs-24{
+    font-size: 24rpx;
+}
+.fs-26{
+    font-size: 26rpx;
+}
+.fs-28{
+    font-size: 28rpx;
+}
+.fs-30{
+    font-size: 30rpx;
+}
+.fs-32{
+    font-size: 32rpx;
+}
+.fs-36{
+    font-size: 36rpx;
+}
+.fs-40{
+    font-size: 40rpx;
+}
+.fs-42{
+    font-size: 42rpx;
+}
+.fs-56{
+    font-size: 56rpx;
+}
+.btn-primary{
+   background: linear-gradient(270deg, #e62c3b 0%, #f74352 100%);
+    color: #ffffff;
+    cursor: pointer;
+}
+.pl-30{
+    padding-left: 30rpx;
+}
+.pr-30{
+    padding-right: 30rpx;
+}
+.pb-30{
+    padding-bottom: 30rpx;
+}
+.mt-30{
+    margin-top: 30rpx;
+}
+.mt-34{
+    margin-top: 34rpx;
+}
+
+.mt-20{
+    margin-top: 20rpx;
+}
+.mt-40{
+    margin-top: 40rpx;
+}
+.mb-20{
+    margin-bottom: 20rpx;
+}
+.text-center{
+    text-align: center;
+}
+.fw-bold{
+    font-weight: bold;
+}
+.fw-500{
+    font-weight: 500;
+}
+.color-999{
+    color: #999999;
+}
+.color-212{
+    color: #212121;
+}
+.color-red{
+    color: #DB303F;
+}
+.color-yellow{
+    color: #FF8812;
+}
+.color-666{
+    color: #666666;
+}
+.bcg-fff{
+    background-color: #ffffff;
+}
+
+.border-red{
+    border-color: #DB303F !important;
+}
+.border-yellow{
+    border-color: #FF8812 !important;
+}
+.display-block{
+    display: block;
+}
